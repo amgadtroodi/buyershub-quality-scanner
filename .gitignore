@@ -3,3 +3,4 @@ auth_state.json
 reports/
 __pycache__/
 *.pyc
+APIKEY.txt
