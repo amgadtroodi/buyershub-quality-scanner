@@ -1,0 +1,1587 @@
+[
+  {
+    "url": "https://www.battlefinensemble.com/company.html?buyerId=ci43u6dlugl2t4s3vk",
+    "company": "14B Capital Management",
+    "overview_words": 18,
+    "strategy_words": 17,
+    "buyerinfo_words": 21,
+    "details_words": 15,
+    "sections": {
+      "overview": {
+        "quality": "ok",
+        "reasons": [],
+        "stats": {
+          "words": 18,
+          "lines": 1,
+          "chars": 101
+        }
+      },
+      "strategy": {
+        "quality": "bad",
+        "reasons": [
+          "placeholder_text"
+        ],
+        "stats": {
+          "words": 17,
+          "lines": 1,
+          "chars": 114
+        }
+      },
+      "buyer_info": {
+        "quality": "ok",
+        "reasons": [],
+        "stats": {
+          "words": 21,
+          "lines": 5,
+          "chars": 146
+        }
+      },
+      "company_details": {
+        "quality": "bad",
+        "reasons": [
+          "placeholder_text"
+        ],
+        "stats": {
+          "words": 15,
+          "lines": 4,
+          "chars": 147
+        }
+      }
+    },
+    "facts": {
+      "aum": "$844M",
+      "date_launched": "02/25/2022",
+      "investment_process": "",
+      "has_data_team": "",
+      "securities_trading": "",
+      "sectors_trading": "",
+      "datasets_purchased": "",
+      "employees": "4",
+      "hq": "La Jolla, CA",
+      "linkedin_company_url": "https://linkedin.com/company/14b-capital-management-lp",
+      "phone": "",
+      "sec_number": ""
+    },
+    "facts_raw": {
+      "buyer_info": {
+        "Current AUM (in $ Millions)": "$844M",
+        "Date Launched": "02/25/2022",
+        "Service Providers": "Jefferies, SS&C, Morgan Stanley",
+        "Pedigree": "KGFM",
+        "Investment Process": "",
+        "Alternative Data Budget": "",
+        "Has Data Team": "",
+        "Securities Trading": "",
+        "Watch List": "",
+        "Sectors Trading": "",
+        "Trading Regions": "",
+        "Data Types": "",
+        "Number Of Datasets Purchased": "",
+        "Products Evaluated Last Year": "",
+        "Data Solution Level": "https://linkedin.com/company/14b-capital-management-lp",
+        "Company Type": "Hedge Fund",
+        "Market Value": "",
+        "Prior Market Value": "",
+        "New Purchases": "",
+        "Reduced Holdings In": "",
+        "Sold Out Of": "",
+        "Time Held All": "",
+        "Time Held Top 10": "",
+        "Time Held Top 20": "",
+        "Top 10 Holdings": "",
+        "Top Buys": "",
+        "Top Holdings": "",
+        "Top Sells": "",
+        "Turnover": "",
+        "Turnover Alt": "",
+        "Invested In Crypto": "",
+        "Is Staking": "",
+        "Yield Farming": "",
+        "Exchanges Used": "",
+        "Digital Asset Instruments Traded": "",
+        "Invested On / Off Chain": "",
+        "Crypto Data Sources": "",
+        "Data Granularity": "",
+        "Data Update Type": "",
+        "Data Length": "",
+        "Crypto Data Types": "",
+        "Hard Liquidate Assets": "",
+        "Asset Management Expertise": "",
+        "Risk Management Practices": "",
+        "Regulators": "",
+        "Typical Investors": "",
+        "Fund Structure": "",
+        "Domicile Location": "",
+        "Admin Providers": "",
+        "Custodian Providers": "",
+        "Compliance Providers": "",
+        "Legal Providers": "",
+        "Prime Brokers": "",
+        "Market Data Providers On Chain": "",
+        "Market Data Providers Off Chain": ""
+      },
+      "company_details": {
+        "Website URL": "https://14bcapital.com",
+        "Number Of Employees": "4",
+        "Company Headquarters": "La Jolla, CA",
+        "LinkedIn Company URL": "https://linkedin.com/company/14b-capital-management-lp",
+        "Tags": "",
+        "Central Index Key": "",
+        "Central Registration Depository": "",
+        "Phone": "",
+        "Securities and Exchange Commission": ""
+      }
+    },
+    "leads_count": 3,
+    "leads_missing_photo": 2,
+    "leads_missing_title": 1,
+    "leads": [
+      {
+        "name": "Ilya Zaides",
+        "title": "Founder, Chief Investment Officer",
+        "note": "",
+        "title_reason": "ok",
+        "linkedin_url": "https://www.linkedin.com/in/ilya-zaides-a77b104/",
+        "lead_key": "https://www.linkedin.com/in/ilya-zaides-a77b104/",
+        "photo_placeholder": false,
+        "photo_reason": "ok",
+        "photo_ref": "https://s3.amazonaws.com/files.battlefinensemble.com/contactImage/contactImage_ci43u6do35l5rbwplx.jpg"
+      },
+      {
+        "name": "Ike Kier",
+        "title": "",
+        "note": "",
+        "title_reason": "missing",
+        "linkedin_url": "https://www.linkedin.com/in/ike-kier-b3aba/",
+        "lead_key": "https://www.linkedin.com/in/ike-kier-b3aba/",
+        "photo_placeholder": true,
+        "photo_reason": "default_image",
+        "photo_ref": "https://www.battlefinensemble.com/img/profile_image.png"
+      },
+      {
+        "name": "Bryan Gleason",
+        "title": "Chief Operating Officer",
+        "note": "",
+        "title_reason": "ok",
+        "linkedin_url": "https://www.linkedin.com/in/bryan-gleason-aa788a4/",
+        "lead_key": "https://www.linkedin.com/in/bryan-gleason-aa788a4/",
+        "photo_placeholder": true,
+        "photo_reason": "default_image",
+        "photo_ref": "https://www.battlefinensemble.com/img/profile_image.png"
+      }
+    ],
+    "status": "FAIL",
+    "issues": "Overview too short (<50); Strategy too short (<50); Company Details too short (<20); Leads missing photo (2); Leads missing title (1)"
+  },
+  {
+    "url": "https://www.battlefinensemble.com/company.html?buyerId=9419350c6b354b9d",
+    "company": "22c Capital",
+    "overview_words": 29,
+    "strategy_words": 71,
+    "buyerinfo_words": 28,
+    "details_words": 30,
+    "sections": {
+      "overview": {
+        "quality": "bad",
+        "reasons": [
+          "placeholder_text"
+        ],
+        "stats": {
+          "words": 29,
+          "lines": 1,
+          "chars": 173
+        }
+      },
+      "strategy": {
+        "quality": "bad",
+        "reasons": [
+          "placeholder_text"
+        ],
+        "stats": {
+          "words": 71,
+          "lines": 1,
+          "chars": 534
+        }
+      },
+      "buyer_info": {
+        "quality": "ok",
+        "reasons": [
+          "no_sentences"
+        ],
+        "stats": {
+          "words": 28,
+          "lines": 7,
+          "chars": 201
+        }
+      },
+      "company_details": {
+        "quality": "ok",
+        "reasons": [],
+        "stats": {
+          "words": 30,
+          "lines": 6,
+          "chars": 258
+        }
+      }
+    },
+    "facts": {
+      "aum": "$120M",
+      "date_launched": "2017",
+      "investment_process": "Quantitative",
+      "has_data_team": "No",
+      "securities_trading": "EQUITIES,FUTURES",
+      "sectors_trading": "Full Coverage",
+      "datasets_purchased": "",
+      "employees": "8 (75% Investors 0% Brokers)",
+      "hq": "7900 Glades Road, Boca Raton FL 33434",
+      "linkedin_company_url": "https://www.linkedin.com/company/22c-capital-llc",
+      "phone": "212-390-9420",
+      "sec_number": "801-117066"
+    },
+    "facts_raw": {
+      "buyer_info": {
+        "Current AUM (in $ Millions)": "$120M",
+        "Date Launched": "2017",
+        "Service Providers": "",
+        "Pedigree": "",
+        "Investment Process": "Quantitative",
+        "Alternative Data Budget": "",
+        "Has Data Team": "No",
+        "Securities Trading": "EQUITIES,FUTURES",
+        "Watch List": "",
+        "Sectors Trading": "Full Coverage",
+        "Trading Regions": "",
+        "Data Types": "",
+        "Number Of Datasets Purchased": "",
+        "Products Evaluated Last Year": "",
+        "Data Solution Level": "https://www.linkedin.com/company/22c-capital-llc",
+        "Company Type": "Venture Capital Fund",
+        "Market Value": "",
+        "Prior Market Value": "",
+        "New Purchases": "",
+        "Reduced Holdings In": "",
+        "Sold Out Of": "",
+        "Time Held All": "",
+        "Time Held Top 10": "",
+        "Time Held Top 20": "",
+        "Top 10 Holdings": "",
+        "Top Buys": "",
+        "Top Holdings": "",
+        "Top Sells": "",
+        "Turnover": "",
+        "Turnover Alt": "",
+        "Invested In Crypto": "",
+        "Is Staking": "",
+        "Yield Farming": "",
+        "Exchanges Used": "",
+        "Digital Asset Instruments Traded": "",
+        "Invested On / Off Chain": "",
+        "Crypto Data Sources": "",
+        "Data Granularity": "",
+        "Data Update Type": "",
+        "Data Length": "",
+        "Crypto Data Types": "",
+        "Hard Liquidate Assets": "",
+        "Asset Management Expertise": "",
+        "Risk Management Practices": "",
+        "Regulators": "",
+        "Typical Investors": "",
+        "Fund Structure": "",
+        "Domicile Location": "",
+        "Admin Providers": "",
+        "Custodian Providers": "",
+        "Compliance Providers": "",
+        "Legal Providers": "",
+        "Prime Brokers": "",
+        "Market Data Providers On Chain": "",
+        "Market Data Providers Off Chain": ""
+      },
+      "company_details": {
+        "Website URL": "https://www.22ccapital.com/",
+        "Number Of Employees": "8 (75% Investors 0% Brokers)",
+        "Company Headquarters": "7900 Glades Road, Boca Raton FL 33434",
+        "LinkedIn Company URL": "https://www.linkedin.com/company/22c-capital-llc",
+        "Tags": "",
+        "Central Index Key": "",
+        "Central Registration Depository": "",
+        "Phone": "212-390-9420",
+        "Securities and Exchange Commission": "801-117066"
+      }
+    },
+    "leads_count": 1,
+    "leads_missing_photo": 0,
+    "leads_missing_title": 1,
+    "leads": [
+      {
+        "name": "John Dunchick",
+        "title": "",
+        "note": "",
+        "title_reason": "missing",
+        "linkedin_url": "https://www.linkedin.com/in/john-dunchick-445454/",
+        "lead_key": "https://www.linkedin.com/in/john-dunchick-445454/",
+        "photo_placeholder": false,
+        "photo_reason": "ok",
+        "photo_ref": "https://s3.amazonaws.com/files.battlefinensemble.com/contactImage/contactImage_ci43u6d3tml0tsjm0f.jpg"
+      }
+    ],
+    "status": "FAIL",
+    "issues": "Overview too short (<50); Leads missing title (1)"
+  },
+  {
+    "url": "https://www.battlefinensemble.com/company.html?buyerId=ci43u6dmiqlc0wlw6q",
+    "company": "26North Partners",
+    "overview_words": 13,
+    "strategy_words": 148,
+    "buyerinfo_words": 17,
+    "details_words": 17,
+    "sections": {
+      "overview": {
+        "quality": "ok",
+        "reasons": [
+          "looks_like_keywords_list"
+        ],
+        "stats": {
+          "words": 13,
+          "lines": 1,
+          "chars": 96
+        }
+      },
+      "strategy": {
+        "quality": "ok",
+        "reasons": [
+          "placeholder_text"
+        ],
+        "stats": {
+          "words": 148,
+          "lines": 1,
+          "chars": 1155
+        }
+      },
+      "buyer_info": {
+        "quality": "bad",
+        "reasons": [
+          "placeholder_text"
+        ],
+        "stats": {
+          "words": 17,
+          "lines": 4,
+          "chars": 135
+        }
+      },
+      "company_details": {
+        "quality": "ok",
+        "reasons": [],
+        "stats": {
+          "words": 17,
+          "lines": 4,
+          "chars": 160
+        }
+      }
+    },
+    "facts": {
+      "aum": "$10M",
+      "date_launched": "2022",
+      "investment_process": "",
+      "has_data_team": "",
+      "securities_trading": "",
+      "sectors_trading": "Financials,Information Technology,Materials",
+      "datasets_purchased": "",
+      "employees": "51 - 200",
+      "hq": "New York, NY",
+      "linkedin_company_url": "https://www.linkedin.com/company/26-north/?trk=similar-pages",
+      "phone": "",
+      "sec_number": ""
+    },
+    "facts_raw": {
+      "buyer_info": {
+        "Current AUM (in $ Millions)": "$10M",
+        "Date Launched": "2022",
+        "Service Providers": "",
+        "Pedigree": "",
+        "Investment Process": "",
+        "Alternative Data Budget": "",
+        "Has Data Team": "",
+        "Securities Trading": "",
+        "Watch List": "",
+        "Sectors Trading": "Financials,Information Technology,Materials",
+        "Trading Regions": "",
+        "Data Types": "",
+        "Number Of Datasets Purchased": "",
+        "Products Evaluated Last Year": "",
+        "Data Solution Level": "https://www.linkedin.com/company/26-north/?trk=similar-pages",
+        "Company Type": "Hedge Fund",
+        "Market Value": "",
+        "Prior Market Value": "",
+        "New Purchases": "",
+        "Reduced Holdings In": "",
+        "Sold Out Of": "",
+        "Time Held All": "",
+        "Time Held Top 10": "",
+        "Time Held Top 20": "",
+        "Top 10 Holdings": "",
+        "Top Buys": "",
+        "Top Holdings": "",
+        "Top Sells": "",
+        "Turnover": "",
+        "Turnover Alt": "",
+        "Invested In Crypto": "",
+        "Is Staking": "",
+        "Yield Farming": "",
+        "Exchanges Used": "",
+        "Digital Asset Instruments Traded": "",
+        "Invested On / Off Chain": "",
+        "Crypto Data Sources": "",
+        "Data Granularity": "",
+        "Data Update Type": "",
+        "Data Length": "",
+        "Crypto Data Types": "",
+        "Hard Liquidate Assets": "",
+        "Asset Management Expertise": "",
+        "Risk Management Practices": "",
+        "Regulators": "",
+        "Typical Investors": "",
+        "Fund Structure": "",
+        "Domicile Location": "",
+        "Admin Providers": "",
+        "Custodian Providers": "",
+        "Compliance Providers": "",
+        "Legal Providers": "",
+        "Prime Brokers": "",
+        "Market Data Providers On Chain": "",
+        "Market Data Providers Off Chain": ""
+      },
+      "company_details": {
+        "Website URL": "https://26n.com/",
+        "Number Of Employees": "51 - 200",
+        "Company Headquarters": "New York, NY",
+        "LinkedIn Company URL": "https://www.linkedin.com/company/26-north/?trk=similar-pages",
+        "Tags": "",
+        "Central Index Key": "",
+        "Central Registration Depository": "",
+        "Phone": "",
+        "Securities and Exchange Commission": ""
+      }
+    },
+    "leads_count": 2,
+    "leads_missing_photo": 0,
+    "leads_missing_title": 1,
+    "leads": [
+      {
+        "name": "Brendan Mcgovern",
+        "title": "Senior Partner & Head of Direct Lending",
+        "note": "",
+        "title_reason": "ok",
+        "linkedin_url": "https://www.linkedin.com/in/brendan-mcgovern-3a25ab256/",
+        "lead_key": "https://www.linkedin.com/in/brendan-mcgovern-3a25ab256/",
+        "photo_placeholder": false,
+        "photo_reason": "ok",
+        "photo_ref": "https://s3.amazonaws.com/files.battlefinensemble.com/contactImage/contactImage_ci43u6dmiqlc0wt5vg.jpg"
+      },
+      {
+        "name": "Josh Harris",
+        "title": "",
+        "note": "",
+        "title_reason": "missing",
+        "linkedin_url": "https://www.linkedin.com/in/josh-harris-apollo/",
+        "lead_key": "https://www.linkedin.com/in/josh-harris-apollo/",
+        "photo_placeholder": false,
+        "photo_reason": "ok",
+        "photo_ref": "https://s3.amazonaws.com/files.battlefinensemble.com/contactImage/contactImage_ci43u6dmiqlc0wtv8c.jpg"
+      }
+    ],
+    "status": "FAIL",
+    "issues": "Overview too short (<50); Buyer Info too short (<20); Company Details too short (<20); Leads missing title (1)"
+  },
+  {
+    "url": "https://www.battlefinensemble.com/company.html?buyerId=ci43u6df8glkqvjrio",
+    "company": "30th Century Partners",
+    "overview_words": 15,
+    "strategy_words": 0,
+    "buyerinfo_words": 3,
+    "details_words": 10,
+    "sections": {
+      "overview": {
+        "quality": "ok",
+        "reasons": [],
+        "stats": {
+          "words": 15,
+          "lines": 1,
+          "chars": 104
+        }
+      },
+      "strategy": {
+        "quality": "bad",
+        "reasons": [
+          "empty"
+        ],
+        "stats": {
+          "words": 0,
+          "lines": 0,
+          "chars": 0
+        }
+      },
+      "buyer_info": {
+        "quality": "ok",
+        "reasons": [],
+        "stats": {
+          "words": 3,
+          "lines": 1,
+          "chars": 18
+        }
+      },
+      "company_details": {
+        "quality": "ok",
+        "reasons": [],
+        "stats": {
+          "words": 10,
+          "lines": 3,
+          "chars": 121
+        }
+      }
+    },
+    "facts": {
+      "aum": "",
+      "date_launched": "2023",
+      "investment_process": "",
+      "has_data_team": "",
+      "securities_trading": "",
+      "sectors_trading": "",
+      "datasets_purchased": "",
+      "employees": "",
+      "hq": "Hong Kong",
+      "linkedin_company_url": "https://www.linkedin.com/company/30thcenturypartners/",
+      "phone": "",
+      "sec_number": ""
+    },
+    "facts_raw": {
+      "buyer_info": {
+        "Current AUM (in $ Millions)": "",
+        "Date Launched": "2023",
+        "Service Providers": "",
+        "Pedigree": "",
+        "Investment Process": "",
+        "Alternative Data Budget": "",
+        "Has Data Team": "",
+        "Securities Trading": "",
+        "Watch List": "",
+        "Sectors Trading": "",
+        "Trading Regions": "",
+        "Data Types": "",
+        "Number Of Datasets Purchased": "",
+        "Products Evaluated Last Year": "",
+        "Data Solution Level": "https://www.linkedin.com/company/30thcenturypartners/",
+        "Company Type": "",
+        "Market Value": "",
+        "Prior Market Value": "",
+        "New Purchases": "",
+        "Reduced Holdings In": "",
+        "Sold Out Of": "",
+        "Time Held All": "",
+        "Time Held Top 10": "",
+        "Time Held Top 20": "",
+        "Top 10 Holdings": "",
+        "Top Buys": "",
+        "Top Holdings": "",
+        "Top Sells": "",
+        "Turnover": "",
+        "Turnover Alt": "",
+        "Invested In Crypto": "",
+        "Is Staking": "",
+        "Yield Farming": "",
+        "Exchanges Used": "",
+        "Digital Asset Instruments Traded": "",
+        "Invested On / Off Chain": "",
+        "Crypto Data Sources": "",
+        "Data Granularity": "",
+        "Data Update Type": "",
+        "Data Length": "",
+        "Crypto Data Types": "",
+        "Hard Liquidate Assets": "",
+        "Asset Management Expertise": "",
+        "Risk Management Practices": "",
+        "Regulators": "",
+        "Typical Investors": "",
+        "Fund Structure": "",
+        "Domicile Location": "",
+        "Admin Providers": "",
+        "Custodian Providers": "",
+        "Compliance Providers": "",
+        "Legal Providers": "",
+        "Prime Brokers": "",
+        "Market Data Providers On Chain": "",
+        "Market Data Providers Off Chain": ""
+      },
+      "company_details": {
+        "Website URL": "",
+        "Number Of Employees": "",
+        "Company Headquarters": "Hong Kong",
+        "LinkedIn Company URL": "https://www.linkedin.com/company/30thcenturypartners/",
+        "Tags": "",
+        "Central Index Key": "",
+        "Central Registration Depository": "",
+        "Phone": "",
+        "Securities and Exchange Commission": ""
+      }
+    },
+    "leads_count": 1,
+    "leads_missing_photo": 1,
+    "leads_missing_title": 0,
+    "leads": [
+      {
+        "name": "Kurt Baker",
+        "title": "Chief Executive Officer",
+        "note": "",
+        "title_reason": "ok",
+        "linkedin_url": "https://www.linkedin.com/in/kurt-baker-7841a2a/",
+        "lead_key": "https://www.linkedin.com/in/kurt-baker-7841a2a/",
+        "photo_placeholder": true,
+        "photo_reason": "default_image",
+        "photo_ref": "https://www.battlefinensemble.com/img/profile_image.png"
+      }
+    ],
+    "status": "FAIL",
+    "issues": "Overview too short (<50); Strategy too short (<50); Buyer Info too short (<20); Company Details too short (<20); Leads missing photo (1); Missing required fact: AUM"
+  },
+  {
+    "url": "https://www.battlefinensemble.com/company.html?buyerId=ci43u6dolrlaka3ow0",
+    "company": "36 South Capital Advisors LLP",
+    "overview_words": 13,
+    "strategy_words": 106,
+    "buyerinfo_words": 16,
+    "details_words": 14,
+    "sections": {
+      "overview": {
+        "quality": "bad",
+        "reasons": [
+          "placeholder_text"
+        ],
+        "stats": {
+          "words": 13,
+          "lines": 1,
+          "chars": 93
+        }
+      },
+      "strategy": {
+        "quality": "ok",
+        "reasons": [
+          "placeholder_text"
+        ],
+        "stats": {
+          "words": 106,
+          "lines": 1,
+          "chars": 690
+        }
+      },
+      "buyer_info": {
+        "quality": "ok",
+        "reasons": [],
+        "stats": {
+          "words": 16,
+          "lines": 4,
+          "chars": 103
+        }
+      },
+      "company_details": {
+        "quality": "ok",
+        "reasons": [],
+        "stats": {
+          "words": 14,
+          "lines": 4,
+          "chars": 159
+        }
+      }
+    },
+    "facts": {
+      "aum": "$1.6B",
+      "date_launched": "2001",
+      "investment_process": "",
+      "has_data_team": "",
+      "securities_trading": "OPTIONS",
+      "sectors_trading": "",
+      "datasets_purchased": "",
+      "employees": "11-50",
+      "hq": "London, England",
+      "linkedin_company_url": "https://www.linkedin.com/company/36-south-capital-advisors/",
+      "phone": "",
+      "sec_number": ""
+    },
+    "facts_raw": {
+      "buyer_info": {
+        "Current AUM (in $ Millions)": "$1.6B",
+        "Date Launched": "2001",
+        "Service Providers": "",
+        "Pedigree": "",
+        "Investment Process": "",
+        "Alternative Data Budget": "",
+        "Has Data Team": "",
+        "Securities Trading": "OPTIONS",
+        "Watch List": "",
+        "Sectors Trading": "",
+        "Trading Regions": "",
+        "Data Types": "",
+        "Number Of Datasets Purchased": "",
+        "Products Evaluated Last Year": "",
+        "Data Solution Level": "https://www.linkedin.com/company/36-south-capital-advisors/",
+        "Company Type": "Hedge Fund",
+        "Market Value": "",
+        "Prior Market Value": "",
+        "New Purchases": "",
+        "Reduced Holdings In": "",
+        "Sold Out Of": "",
+        "Time Held All": "",
+        "Time Held Top 10": "",
+        "Time Held Top 20": "",
+        "Top 10 Holdings": "",
+        "Top Buys": "",
+        "Top Holdings": "",
+        "Top Sells": "",
+        "Turnover": "",
+        "Turnover Alt": "",
+        "Invested In Crypto": "",
+        "Is Staking": "",
+        "Yield Farming": "",
+        "Exchanges Used": "",
+        "Digital Asset Instruments Traded": "",
+        "Invested On / Off Chain": "",
+        "Crypto Data Sources": "",
+        "Data Granularity": "",
+        "Data Update Type": "",
+        "Data Length": "",
+        "Crypto Data Types": "",
+        "Hard Liquidate Assets": "",
+        "Asset Management Expertise": "",
+        "Risk Management Practices": "",
+        "Regulators": "",
+        "Typical Investors": "",
+        "Fund Structure": "",
+        "Domicile Location": "",
+        "Admin Providers": "",
+        "Custodian Providers": "",
+        "Compliance Providers": "",
+        "Legal Providers": "",
+        "Prime Brokers": "",
+        "Market Data Providers On Chain": "",
+        "Market Data Providers Off Chain": ""
+      },
+      "company_details": {
+        "Website URL": "https://www.36south.com/",
+        "Number Of Employees": "11-50",
+        "Company Headquarters": "London, England",
+        "LinkedIn Company URL": "https://www.linkedin.com/company/36-south-capital-advisors/",
+        "Tags": "",
+        "Central Index Key": "",
+        "Central Registration Depository": "",
+        "Phone": "",
+        "Securities and Exchange Commission": ""
+      }
+    },
+    "leads_count": 3,
+    "leads_missing_photo": 2,
+    "leads_missing_title": 0,
+    "leads": [
+      {
+        "name": "Hamish Limbrick",
+        "title": "Head of I.T. and Information Systems, CISO",
+        "note": "",
+        "title_reason": "ok",
+        "linkedin_url": "https://www.linkedin.com/in/hamish-limbrick-69a66528/",
+        "lead_key": "https://www.linkedin.com/in/hamish-limbrick-69a66528/",
+        "photo_placeholder": true,
+        "photo_reason": "default_image",
+        "photo_ref": "https://www.battlefinensemble.com/img/profile_image.png"
+      },
+      {
+        "name": "Michael Tasker",
+        "title": "Chief Executive Officer",
+        "note": "",
+        "title_reason": "ok",
+        "linkedin_url": "https://www.linkedin.com/in/michael-tasker-4315703/",
+        "lead_key": "https://www.linkedin.com/in/michael-tasker-4315703/",
+        "photo_placeholder": false,
+        "photo_reason": "ok",
+        "photo_ref": "https://s3.amazonaws.com/files.battlefinensemble.com/contactImage/contactImage_ci43u6df17lakapa1c.jpg"
+      },
+      {
+        "name": "Andrew D.",
+        "title": "Head of Quantitative Research",
+        "note": "",
+        "title_reason": "ok",
+        "linkedin_url": "https://www.linkedin.com/in/andrew-d-26300a55/",
+        "lead_key": "https://www.linkedin.com/in/andrew-d-26300a55/",
+        "photo_placeholder": true,
+        "photo_reason": "default_image",
+        "photo_ref": "https://www.battlefinensemble.com/img/profile_image.png"
+      }
+    ],
+    "status": "FAIL",
+    "issues": "Overview too short (<50); Buyer Info too short (<20); Company Details too short (<20); Leads missing photo (2)"
+  },
+  {
+    "url": "https://www.battlefinensemble.com/company.html?buyerId=ci43u6dizalc0wuxpw",
+    "company": "3G Capital",
+    "overview_words": 51,
+    "strategy_words": 74,
+    "buyerinfo_words": 13,
+    "details_words": 15,
+    "sections": {
+      "overview": {
+        "quality": "bad",
+        "reasons": [
+          "placeholder_text"
+        ],
+        "stats": {
+          "words": 51,
+          "lines": 1,
+          "chars": 352
+        }
+      },
+      "strategy": {
+        "quality": "bad",
+        "reasons": [
+          "placeholder_text"
+        ],
+        "stats": {
+          "words": 74,
+          "lines": 2,
+          "chars": 462
+        }
+      },
+      "buyer_info": {
+        "quality": "ok",
+        "reasons": [],
+        "stats": {
+          "words": 13,
+          "lines": 3,
+          "chars": 77
+        }
+      },
+      "company_details": {
+        "quality": "ok",
+        "reasons": [],
+        "stats": {
+          "words": 15,
+          "lines": 4,
+          "chars": 142
+        }
+      }
+    },
+    "facts": {
+      "aum": "$17.0B",
+      "date_launched": "2004",
+      "investment_process": "",
+      "has_data_team": "",
+      "securities_trading": "",
+      "sectors_trading": "",
+      "datasets_purchased": "",
+      "employees": "51-200",
+      "hq": "New York, NY",
+      "linkedin_company_url": "https://www.linkedin.com/company/3g-capital/",
+      "phone": "",
+      "sec_number": ""
+    },
+    "facts_raw": {
+      "buyer_info": {
+        "Current AUM (in $ Millions)": "$17.0B",
+        "Date Launched": "2004",
+        "Service Providers": "",
+        "Pedigree": "",
+        "Investment Process": "",
+        "Alternative Data Budget": "",
+        "Has Data Team": "",
+        "Securities Trading": "",
+        "Watch List": "",
+        "Sectors Trading": "",
+        "Trading Regions": "",
+        "Data Types": "",
+        "Number Of Datasets Purchased": "",
+        "Products Evaluated Last Year": "",
+        "Data Solution Level": "https://www.linkedin.com/company/3g-capital/",
+        "Company Type": "Hedge Fund",
+        "Market Value": "",
+        "Prior Market Value": "",
+        "New Purchases": "",
+        "Reduced Holdings In": "",
+        "Sold Out Of": "",
+        "Time Held All": "",
+        "Time Held Top 10": "",
+        "Time Held Top 20": "",
+        "Top 10 Holdings": "",
+        "Top Buys": "",
+        "Top Holdings": "",
+        "Top Sells": "",
+        "Turnover": "",
+        "Turnover Alt": "",
+        "Invested In Crypto": "",
+        "Is Staking": "",
+        "Yield Farming": "",
+        "Exchanges Used": "",
+        "Digital Asset Instruments Traded": "",
+        "Invested On / Off Chain": "",
+        "Crypto Data Sources": "",
+        "Data Granularity": "",
+        "Data Update Type": "",
+        "Data Length": "",
+        "Crypto Data Types": "",
+        "Hard Liquidate Assets": "",
+        "Asset Management Expertise": "",
+        "Risk Management Practices": "",
+        "Regulators": "",
+        "Typical Investors": "",
+        "Fund Structure": "",
+        "Domicile Location": "",
+        "Admin Providers": "",
+        "Custodian Providers": "",
+        "Compliance Providers": "",
+        "Legal Providers": "",
+        "Prime Brokers": "",
+        "Market Data Providers On Chain": "",
+        "Market Data Providers Off Chain": ""
+      },
+      "company_details": {
+        "Website URL": "https://www.3g-capital.com/",
+        "Number Of Employees": "51-200",
+        "Company Headquarters": "New York, NY",
+        "LinkedIn Company URL": "https://www.linkedin.com/company/3g-capital/",
+        "Tags": "",
+        "Central Index Key": "",
+        "Central Registration Depository": "",
+        "Phone": "",
+        "Securities and Exchange Commission": ""
+      }
+    },
+    "leads_count": 1,
+    "leads_missing_photo": 1,
+    "leads_missing_title": 1,
+    "leads": [
+      {
+        "name": "Alex Behring",
+        "title": "",
+        "note": "",
+        "title_reason": "company_name",
+        "linkedin_url": "https://www.linkedin.com/in/alex-behring-72678424/",
+        "lead_key": "https://www.linkedin.com/in/alex-behring-72678424/",
+        "photo_placeholder": true,
+        "photo_reason": "default_image",
+        "photo_ref": "https://www.battlefinensemble.com/img/profile_image.png"
+      }
+    ],
+    "status": "FAIL",
+    "issues": "Buyer Info too short (<20); Company Details too short (<20); Leads missing photo (1); Leads missing title (1)"
+  },
+  {
+    "url": "https://www.battlefinensemble.com/company.html?buyerId=ci43u6di7nmiyts2j5",
+    "company": "42.com",
+    "overview_words": 22,
+    "strategy_words": 50,
+    "buyerinfo_words": 14,
+    "details_words": 10,
+    "sections": {
+      "overview": {
+        "quality": "ok",
+        "reasons": [],
+        "stats": {
+          "words": 22,
+          "lines": 1,
+          "chars": 137
+        }
+      },
+      "strategy": {
+        "quality": "ok",
+        "reasons": [],
+        "stats": {
+          "words": 50,
+          "lines": 1,
+          "chars": 295
+        }
+      },
+      "buyer_info": {
+        "quality": "ok",
+        "reasons": [],
+        "stats": {
+          "words": 14,
+          "lines": 4,
+          "chars": 112
+        }
+      },
+      "company_details": {
+        "quality": "ok",
+        "reasons": [],
+        "stats": {
+          "words": 10,
+          "lines": 3,
+          "chars": 84
+        }
+      }
+    },
+    "facts": {
+      "aum": "",
+      "date_launched": "10/2025",
+      "investment_process": "Quantitative",
+      "has_data_team": "",
+      "securities_trading": "CRYPTO CURRENCY",
+      "sectors_trading": "",
+      "datasets_purchased": "",
+      "employees": "2-10",
+      "hq": "Amsterdam, Netherlands",
+      "linkedin_company_url": "",
+      "phone": "",
+      "sec_number": ""
+    },
+    "facts_raw": {
+      "buyer_info": {
+        "Current AUM (in $ Millions)": "",
+        "Date Launched": "10/2025",
+        "Service Providers": "",
+        "Pedigree": "",
+        "Investment Process": "Quantitative",
+        "Alternative Data Budget": "",
+        "Has Data Team": "",
+        "Securities Trading": "CRYPTO CURRENCY",
+        "Watch List": "",
+        "Sectors Trading": "",
+        "Trading Regions": "",
+        "Data Types": "",
+        "Number Of Datasets Purchased": "",
+        "Products Evaluated Last Year": "",
+        "Data Solution Level": "",
+        "Company Type": "Hedge Fund",
+        "Market Value": "",
+        "Prior Market Value": "",
+        "New Purchases": "",
+        "Reduced Holdings In": "",
+        "Sold Out Of": "",
+        "Time Held All": "",
+        "Time Held Top 10": "",
+        "Time Held Top 20": "",
+        "Top 10 Holdings": "",
+        "Top Buys": "",
+        "Top Holdings": "",
+        "Top Sells": "",
+        "Turnover": "",
+        "Turnover Alt": "",
+        "Invested In Crypto": "",
+        "Is Staking": "",
+        "Yield Farming": "",
+        "Exchanges Used": "",
+        "Digital Asset Instruments Traded": "",
+        "Invested On / Off Chain": "",
+        "Crypto Data Sources": "",
+        "Data Granularity": "",
+        "Data Update Type": "",
+        "Data Length": "",
+        "Crypto Data Types": "",
+        "Hard Liquidate Assets": "",
+        "Asset Management Expertise": "",
+        "Risk Management Practices": "",
+        "Regulators": "",
+        "Typical Investors": "",
+        "Fund Structure": "",
+        "Domicile Location": "",
+        "Admin Providers": "",
+        "Custodian Providers": "",
+        "Compliance Providers": "",
+        "Legal Providers": "",
+        "Prime Brokers": "",
+        "Market Data Providers On Chain": "",
+        "Market Data Providers Off Chain": ""
+      },
+      "company_details": {
+        "Website URL": "https://www.42.com/",
+        "Number Of Employees": "2-10",
+        "Company Headquarters": "Amsterdam, Netherlands",
+        "LinkedIn Company URL": "",
+        "Tags": "",
+        "Central Index Key": "",
+        "Central Registration Depository": "",
+        "Phone": "",
+        "Securities and Exchange Commission": ""
+      }
+    },
+    "leads_count": 1,
+    "leads_missing_photo": 0,
+    "leads_missing_title": 0,
+    "leads": [
+      {
+        "name": "Mira Weiser",
+        "title": "Co-founder & CEO",
+        "note": "Attending next event!",
+        "title_reason": "ok",
+        "linkedin_url": "https://www.linkedin.com/in/mira-weiser/",
+        "lead_key": "https://www.linkedin.com/in/mira-weiser/",
+        "photo_placeholder": false,
+        "photo_reason": "ok",
+        "photo_ref": "https://s3.amazonaws.com/files.battlefinensemble.com/contactImage/contactImage_ci43u6dhtgmiytx8ph.jpg"
+      }
+    ],
+    "status": "FAIL",
+    "issues": "Overview too short (<50); Buyer Info too short (<20); Company Details too short (<20); Missing required fact: AUM; Missing required fact: LinkedIn Company URL"
+  },
+  {
+    "url": "https://www.battlefinensemble.com/company.html?buyerId=ci43u6d5pzld1w1557",
+    "company": "98Six",
+    "overview_words": 50,
+    "strategy_words": 77,
+    "buyerinfo_words": 18,
+    "details_words": 14,
+    "sections": {
+      "overview": {
+        "quality": "bad",
+        "reasons": [
+          "placeholder_text"
+        ],
+        "stats": {
+          "words": 50,
+          "lines": 1,
+          "chars": 361
+        }
+      },
+      "strategy": {
+        "quality": "bad",
+        "reasons": [
+          "placeholder_text"
+        ],
+        "stats": {
+          "words": 77,
+          "lines": 1,
+          "chars": 585
+        }
+      },
+      "buyer_info": {
+        "quality": "ok",
+        "reasons": [],
+        "stats": {
+          "words": 18,
+          "lines": 4,
+          "chars": 110
+        }
+      },
+      "company_details": {
+        "quality": "ok",
+        "reasons": [],
+        "stats": {
+          "words": 14,
+          "lines": 4,
+          "chars": 147
+        }
+      }
+    },
+    "facts": {
+      "aum": "$850M",
+      "date_launched": "1/2021",
+      "investment_process": "",
+      "has_data_team": "",
+      "securities_trading": "",
+      "sectors_trading": "Real Estate",
+      "datasets_purchased": "",
+      "employees": "11-50",
+      "hq": "Bridgeport, Connecticut",
+      "linkedin_company_url": "https://www.linkedin.com/company/98six/",
+      "phone": "",
+      "sec_number": ""
+    },
+    "facts_raw": {
+      "buyer_info": {
+        "Current AUM (in $ Millions)": "$850M",
+        "Date Launched": "1/2021",
+        "Service Providers": "",
+        "Pedigree": "",
+        "Investment Process": "",
+        "Alternative Data Budget": "",
+        "Has Data Team": "",
+        "Securities Trading": "",
+        "Watch List": "",
+        "Sectors Trading": "Real Estate",
+        "Data Types": "Real Estate Data",
+        "Number Of Datasets Purchased": "",
+        "Products Evaluated Last Year": "",
+        "Data Solution Level": "https://www.linkedin.com/company/98six/",
+        "Company Type": "",
+        "Market Value": "",
+        "Prior Market Value": "",
+        "New Purchases": "",
+        "Reduced Holdings In": "",
+        "Sold Out Of": "",
+        "Time Held All": "",
+        "Time Held Top 10": "",
+        "Time Held Top 20": "",
+        "Top 10 Holdings": "",
+        "Top Buys": "",
+        "Top Holdings": "",
+        "Top Sells": "",
+        "Turnover": "",
+        "Turnover Alt": "",
+        "Invested In Crypto": "",
+        "Is Staking": "",
+        "Yield Farming": "",
+        "Exchanges Used": "",
+        "Digital Asset Instruments Traded": "",
+        "Invested On / Off Chain": "",
+        "Crypto Data Sources": "",
+        "Data Granularity": "",
+        "Data Update Type": "",
+        "Data Length": "",
+        "Crypto Data Types": "",
+        "Hard Liquidate Assets": "",
+        "Asset Management Expertise": "",
+        "Risk Management Practices": "",
+        "Regulators": "",
+        "Typical Investors": "",
+        "Fund Structure": "",
+        "Domicile Location": "",
+        "Admin Providers": "",
+        "Custodian Providers": "",
+        "Compliance Providers": "",
+        "Legal Providers": "",
+        "Prime Brokers": "",
+        "Market Data Providers On Chain": "",
+        "Market Data Providers Off Chain": ""
+      },
+      "company_details": {
+        "Website URL": "https://98six.com/",
+        "Number Of Employees": "11-50",
+        "Company Headquarters": "Bridgeport, Connecticut",
+        "LinkedIn Company URL": "https://www.linkedin.com/company/98six/",
+        "Tags": "",
+        "Central Index Key": "",
+        "Central Registration Depository": "",
+        "Phone": "",
+        "Securities and Exchange Commission": ""
+      }
+    },
+    "leads_count": 2,
+    "leads_missing_photo": 0,
+    "leads_missing_title": 1,
+    "leads": [
+      {
+        "name": "Matt Wanderer",
+        "title": "Managing Partner",
+        "note": "",
+        "title_reason": "ok",
+        "linkedin_url": "https://www.linkedin.com/in/mattwanderer/",
+        "lead_key": "https://www.linkedin.com/in/mattwanderer/",
+        "photo_placeholder": false,
+        "photo_reason": "ok",
+        "photo_ref": "https://s3.amazonaws.com/files.battlefinensemble.com/contactImage/contactImage_ci43u6d9v3l155junz.jpg"
+      },
+      {
+        "name": "Matt Wander",
+        "title": "",
+        "note": "",
+        "title_reason": "missing",
+        "linkedin_url": "https://www.linkedin.com/in/mattwanderer/",
+        "lead_key": "https://www.linkedin.com/in/mattwanderer/",
+        "photo_placeholder": false,
+        "photo_reason": "ok",
+        "photo_ref": "https://s3.amazonaws.com/files.battlefinensemble.com/contactImage/contactImage_ci43u6dekcld1wgfx5.jpg"
+      }
+    ],
+    "status": "FAIL",
+    "issues": "Buyer Info too short (<20); Company Details too short (<20); Leads missing title (1)"
+  },
+  {
+    "url": "https://www.battlefinensemble.com/company.html?buyerId=2743aeee932f4ab4",
+    "company": "A.R.T. Advisors, LLC",
+    "overview_words": 25,
+    "strategy_words": 64,
+    "buyerinfo_words": 33,
+    "details_words": 30,
+    "sections": {
+      "overview": {
+        "quality": "bad",
+        "reasons": [
+          "placeholder_text"
+        ],
+        "stats": {
+          "words": 25,
+          "lines": 1,
+          "chars": 145
+        }
+      },
+      "strategy": {
+        "quality": "bad",
+        "reasons": [
+          "placeholder_text"
+        ],
+        "stats": {
+          "words": 64,
+          "lines": 2,
+          "chars": 399
+        }
+      },
+      "buyer_info": {
+        "quality": "bad",
+        "reasons": [
+          "placeholder_text",
+          "no_sentences"
+        ],
+        "stats": {
+          "words": 33,
+          "lines": 7,
+          "chars": 285
+        }
+      },
+      "company_details": {
+        "quality": "ok",
+        "reasons": [],
+        "stats": {
+          "words": 30,
+          "lines": 6,
+          "chars": 259
+        }
+      }
+    },
+    "facts": {
+      "aum": "$265M",
+      "date_launched": "2001",
+      "investment_process": "Quantitative",
+      "has_data_team": "No",
+      "securities_trading": "EQUITIES",
+      "sectors_trading": "Consumer Discretionary,Consumer Staples,Energy,Health Care,Information Technology,Real Estate,Full Coverage",
+      "datasets_purchased": "20",
+      "employees": "30 (57% Investors 0% Brokers)",
+      "hq": "500 Park Avenue, New York NY 10022",
+      "linkedin_company_url": "https://www.linkedin.com/company/a-r-t-advisors-llc/",
+      "phone": "212-303-0505",
+      "sec_number": "801-73872"
+    },
+    "facts_raw": {
+      "buyer_info": {
+        "Current AUM (in $ Millions)": "$265M",
+        "Date Launched": "2001",
+        "Service Providers": "",
+        "Pedigree": "",
+        "Investment Process": "Quantitative",
+        "Alternative Data Budget": "",
+        "Has Data Team": "No",
+        "Securities Trading": "EQUITIES",
+        "Watch List": "",
+        "Sectors Trading": "Consumer Discretionary,Consumer Staples,Energy,Health Care,Information Technology,Real Estate,Full Coverage",
+        "Data Types": "",
+        "Number Of Datasets Purchased": "20",
+        "Products Evaluated Last Year": "",
+        "Data Solution Level": "https://www.linkedin.com/company/a-r-t-advisors-llc/",
+        "Company Type": "",
+        "Market Value": "",
+        "Prior Market Value": "",
+        "New Purchases": "",
+        "Reduced Holdings In": "",
+        "Sold Out Of": "",
+        "Time Held All": "",
+        "Time Held Top 10": "",
+        "Time Held Top 20": "",
+        "Top 10 Holdings": "",
+        "Top Buys": "",
+        "Top Holdings": "",
+        "Top Sells": "",
+        "Turnover": "",
+        "Turnover Alt": "",
+        "Invested In Crypto": "",
+        "Is Staking": "",
+        "Yield Farming": "",
+        "Exchanges Used": "",
+        "Digital Asset Instruments Traded": "",
+        "Invested On / Off Chain": "",
+        "Crypto Data Sources": "",
+        "Data Granularity": "",
+        "Data Update Type": "",
+        "Data Length": "",
+        "Crypto Data Types": "",
+        "Hard Liquidate Assets": "",
+        "Asset Management Expertise": "",
+        "Risk Management Practices": "",
+        "Regulators": "",
+        "Typical Investors": "",
+        "Fund Structure": "",
+        "Domicile Location": "",
+        "Admin Providers": "",
+        "Custodian Providers": "",
+        "Compliance Providers": "",
+        "Legal Providers": "",
+        "Prime Brokers": "",
+        "Market Data Providers On Chain": "",
+        "Market Data Providers Off Chain": ""
+      },
+      "company_details": {
+        "Website URL": "",
+        "Number Of Employees": "30 (57% Investors 0% Brokers)",
+        "Company Headquarters": "500 Park Avenue, New York NY 10022",
+        "LinkedIn Company URL": "https://www.linkedin.com/company/a-r-t-advisors-llc/",
+        "Tags": "",
+        "Central Index Key": "",
+        "Central Registration Depository": "",
+        "Phone": "212-303-0505",
+        "Securities and Exchange Commission": "801-73872"
+      }
+    },
+    "leads_count": 1,
+    "leads_missing_photo": 0,
+    "leads_missing_title": 0,
+    "leads": [
+      {
+        "name": "Michael Sama",
+        "title": "Director of Trading & Business Strategy",
+        "note": "",
+        "title_reason": "ok",
+        "linkedin_url": "https://www.linkedin.com/in/michael-sama-cfa-21218671/",
+        "lead_key": "https://www.linkedin.com/in/michael-sama-cfa-21218671/",
+        "photo_placeholder": false,
+        "photo_reason": "ok",
+        "photo_ref": "https://s3.amazonaws.com/files.battlefinensemble.com/contactImage/contactImage_ci43u6d28nlcgeot6p.jpg"
+      }
+    ],
+    "status": "FAIL",
+    "issues": "Overview too short (<50)"
+  },
+  {
+    "url": "https://www.battlefinensemble.com/company.html?buyerId=ci43u6d1q5l5ld0mzw",
+    "company": "ABC Arbitrage",
+    "overview_words": 26,
+    "strategy_words": 129,
+    "buyerinfo_words": 9,
+    "details_words": 28,
+    "sections": {
+      "overview": {
+        "quality": "ok",
+        "reasons": [],
+        "stats": {
+          "words": 26,
+          "lines": 1,
+          "chars": 175
+        }
+      },
+      "strategy": {
+        "quality": "ok",
+        "reasons": [
+          "placeholder_text"
+        ],
+        "stats": {
+          "words": 129,
+          "lines": 5,
+          "chars": 876
+        }
+      },
+      "buyer_info": {
+        "quality": "ok",
+        "reasons": [],
+        "stats": {
+          "words": 9,
+          "lines": 2,
+          "chars": 58
+        }
+      },
+      "company_details": {
+        "quality": "bad",
+        "reasons": [
+          "placeholder_text"
+        ],
+        "stats": {
+          "words": 28,
+          "lines": 5,
+          "chars": 251
+        }
+      }
+    },
+    "facts": {
+      "aum": "$600M",
+      "date_launched": "07/15/1995",
+      "investment_process": "",
+      "has_data_team": "",
+      "securities_trading": "",
+      "sectors_trading": "",
+      "datasets_purchased": "",
+      "employees": "51-200",
+      "hq": "Paris, Paris",
+      "linkedin_company_url": "https://www.linkedin.com/company/abcarbitrage/",
+      "phone": "",
+      "sec_number": ""
+    },
+    "facts_raw": {
+      "buyer_info": {
+        "Current AUM (in $ Millions)": "$600M",
+        "Date Launched": "07/15/1995",
+        "Service Providers": "",
+        "Pedigree": "",
+        "Investment Process": "",
+        "Alternative Data Budget": "",
+        "Has Data Team": "",
+        "Securities Trading": "",
+        "Watch List": "",
+        "Sectors Trading": "",
+        "Trading Regions": "",
+        "Data Types": "",
+        "Number Of Datasets Purchased": "",
+        "Products Evaluated Last Year": "",
+        "Data Solution Level": "https://www.linkedin.com/company/abcarbitrage/",
+        "Company Type": "",
+        "Market Value": "",
+        "Prior Market Value": "",
+        "New Purchases": "",
+        "Reduced Holdings In": "",
+        "Sold Out Of": "",
+        "Time Held All": "",
+        "Time Held Top 10": "",
+        "Time Held Top 20": "",
+        "Top 10 Holdings": "",
+        "Top Buys": "",
+        "Top Holdings": "",
+        "Top Sells": "",
+        "Turnover": "",
+        "Turnover Alt": "",
+        "Invested In Crypto": "",
+        "Is Staking": "",
+        "Yield Farming": "",
+        "Exchanges Used": "",
+        "Digital Asset Instruments Traded": "",
+        "Invested On / Off Chain": "",
+        "Crypto Data Sources": "",
+        "Data Granularity": "",
+        "Data Update Type": "",
+        "Data Length": "",
+        "Crypto Data Types": "",
+        "Hard Liquidate Assets": "",
+        "Asset Management Expertise": "",
+        "Risk Management Practices": "",
+        "Regulators": "",
+        "Typical Investors": "",
+        "Fund Structure": "",
+        "Domicile Location": "",
+        "Admin Providers": "",
+        "Custodian Providers": "",
+        "Compliance Providers": "",
+        "Legal Providers": "",
+        "Prime Brokers": "",
+        "Market Data Providers On Chain": "",
+        "Market Data Providers Off Chain": ""
+      },
+      "company_details": {
+        "Website URL": "https://www.abc-arbitrage.com/",
+        "Number Of Employees": "51-200",
+        "Company Headquarters": "Paris, Paris",
+        "LinkedIn Company URL": "https://www.linkedin.com/company/abcarbitrage/",
+        "Tags": "asset management, alternative management, investment funds, and management on behalf of third parties",
+        "Central Index Key": "",
+        "Central Registration Depository": "",
+        "Phone": "",
+        "Securities and Exchange Commission": ""
+      }
+    },
+    "leads_count": 1,
+    "leads_missing_photo": 0,
+    "leads_missing_title": 1,
+    "leads": [
+      {
+        "name": "Dominique Ceolin",
+        "title": "",
+        "note": "",
+        "title_reason": "missing",
+        "linkedin_url": "https://www.linkedin.com/in/dominique-ceolin-7405921/",
+        "lead_key": "https://www.linkedin.com/in/dominique-ceolin-7405921/",
+        "photo_placeholder": false,
+        "photo_reason": "ok",
+        "photo_ref": "https://s3.amazonaws.com/files.battlefinensemble.com/contactImage/contactImage_ci43u6daefl5letbzu.jpg"
+      }
+    ],
+    "status": "FAIL",
+    "issues": "Overview too short (<50); Buyer Info too short (<20); Leads missing title (1)"
+  }
+]
